@@ -70,12 +70,12 @@
         <dependency>
             <groupId>com.github.aquality-automation</groupId>
             <artifactId>aquality-selenium-core</artifactId>
-            <version>5.3.0</version>
+            <version>5.4.0</version>
         </dependency>
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
-            <version>4.53.0</version>
+            <version>4.54.0</version>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
