@@ -9,7 +9,7 @@ jobs:
   displayName: Analyse code with SonarQube
 
   steps:
-    - task: SonarCloudPrepare@3
+    - task: SonarCloudPrepare@5
       displayName: 'Prepare SonarCloud analysis'
       inputs:
         SonarCloud: 'SonarCloud'
@@ -32,13 +32,13 @@ jobs:
         effectivePomSkip: false
         sonarQubeRunAnalysis: false
 
-    - task: SonarCloudAnalyze@3
+    - task: SonarCloudAnalyze@5
       inputs:
         jdkversion: 'JAVA_HOME_21_X64'
       displayName: 'Run SonarCloud code analysis'
       continueOnError: true
 
-    - task: SonarCloudPublish@3
+    - task: SonarCloudPublish@5
       displayName: 'Publish SonarCloud quality gate results'
       inputs:
         pollingTimeoutSec: '300'
